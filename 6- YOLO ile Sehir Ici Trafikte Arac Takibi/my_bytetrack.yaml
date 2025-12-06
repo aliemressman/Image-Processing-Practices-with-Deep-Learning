@@ -1,0 +1,26 @@
+# my_bytetrack.yaml
+# YOLOv8 + ByteTrack için, ID'leri biraz daha stabil tutmaya yönelik ayar
+
+tracker_type: bytetrack  # aynen bırakıyoruz
+
+# İlk eşleşme eşiği (yüksek güvenli detections için)
+# Biraz düşürdük: zayıf ama tutarlı araçları da kaybetmesin diye.
+track_high_thresh: 0.20   # default: 0.25
+
+# Düşük skorlu eşleşmeler için eşik
+track_low_thresh: 0.10    # default ile aynı, risk almak istemiyoruz
+
+# Yeni track başlatma eşiği
+# Biraz düşürdük ki araç kısa süre kaybolup dönünce daha kolay "aynı track" ile eşleştirilsin.
+new_track_thresh: 0.10    # default: 0.25
+
+# KAYIP track'leri kaç frame boyunca hayatta tutacağımız
+# Bunu büyütmek, kısa occlusion (geçici kaybolma) durumlarında ID'nin hemen yok olmamasını sağlar.
+track_buffer: 200          # default: 30
+
+# Eşleştirme benzerlik eşiği (IoU / cost)
+# Biraz gevşetiyoruz, aynı aracı biraz farklı konumlarla da eşleştirebilsin diye.
+match_thresh: 0.7         # default: 0.8
+
+# Skoru, hareket ve IoU ile birleştirerek eşleştirme yap
+fuse_score: True          # aynen bırakıyoruz

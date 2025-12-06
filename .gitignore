@@ -1,0 +1,34 @@
+# Buyuk medya dosyalari
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Model dosyalari (GitHub limiti 100MB)
+*.h5
+*.keras
+*.weights
+*.pt
+*.pth
+*.task
+
+# Sanal ortam
+derin_image__venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+# CSV veri setlerini engelle
+*.csv
+
+# YOLO veri setlerini engelle (Uzun dosya isimleri sorunu icin)
+traffic-sign-detection/
+dataset/
+datasets/
+
+# Resim uzantilarini engelle (Kod haric her seyi engeller)
+*.jpg
+*.jpeg
+*.png
+*.bmp
