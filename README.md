@@ -1,25 +1,20 @@
 ﻿# Image-Processing-Practices-with-Deep-Learning
 
-1. MNIST ile Görüntü Ön İşleme ve ANN
-Ne: El yazısı rakamların (0-9) bilgisayar tarafından otomatik olarak tanınmasını sağlayan temel bir görüntü işleme projesidir.
+## 1. MNIST ile Görüntü Ön İşleme ve ANN
+    Ne: El yazısı rakamların (0-9) bilgisayar tarafından otomatik olarak tanınmasını sağlayan temel bir görüntü işleme projesidir.
+    Nasıl: MNIST veri seti kullanıldı. Görüntüler normalize edildi ve düzleştirildi (flatten). Yapay Sinir Ağları (ANN) mimarisi ile Dense katmanlar kullanılarak model eğitildi.
 
-Nasıl: MNIST veri seti kullanıldı. Görüntüler normalize edildi ve düzleştirildi (flatten). Yapay Sinir Ağları (ANN) mimarisi ile Dense katmanlar kullanılarak model eğitildi.
+    Sonuç: Model, test verisi üzerinde yüksek doğruluk oranıyla el yazısı rakamları sınıflandırabilmektedir.
 
-Sonuç: Model, test verisi üzerinde yüksek doğruluk oranıyla el yazısı rakamları sınıflandırabilmektedir.
+## 2. CNN ile Çiçek Türü Sınıflandırma
+    Ne: Farklı çiçek türlerini (Gül, Papatya, Lale vb.) görsellerden ayırt eden bir sınıflandırma modelidir.
+    Nasıl: Evrişimli Sinir Ağları (CNN) kullanıldı. Convolutional ve Pooling katmanları ile görsel öznitelikler çıkarıldı. Veri artırma (Data Augmentation) teknikleri ile modelin genelleme yeteneği artırıldı.
+    Sonuç: Karmaşık arka planlara sahip çiçek görsellerinde bile model başarılı bir şekilde tür tahmini yapmaktadır.
 
-2. CNN ile Çiçek Türü Sınıflandırma
-Ne: Farklı çiçek türlerini (Gül, Papatya, Lale vb.) görsellerden ayırt eden bir sınıflandırma modelidir.
-
-Nasıl: Evrişimli Sinir Ağları (CNN) kullanıldı. Convolutional ve Pooling katmanları ile görsel öznitelikler çıkarıldı. Veri artırma (Data Augmentation) teknikleri ile modelin genelleme yeteneği artırıldı.
-
-Sonuç: Karmaşık arka planlara sahip çiçek görsellerinde bile model başarılı bir şekilde tür tahmini yapmaktadır.
-
-3. Transfer Learning ile Zatürre Hastalığı Tespiti
-Ne: Akciğer röntgen görüntülerini analizerek hastanın zatürre (pneumonia) olup olmadığını tespit eden medikal bir yapay zeka uygulamasıdır.
-
-Nasıl: Sıfırdan bir model eğitmek yerine, önceden eğitilmiş (VGG16 veya ResNet) modeller kullanılarak Transfer Learning (Transfer Öğrenme) tekniği uygulandı. Son katmanlar probleme özgü olarak yeniden eğitildi.
-
-Sonuç: Sınırlı sayıda veri ile yüksek hassasiyetli (high sensitivity) bir medikal teşhis modeli elde edildi.
+## 3. Transfer Learning ile Zatürre Hastalığı Tespiti
+    Ne: Akciğer röntgen görüntülerini analizerek hastanın zatürre (pneumonia) olup olmadığını tespit eden medikal bir yapay zeka uygulamasıdır.
+    Nasıl: Sıfırdan bir model eğitmek yerine, önceden eğitilmiş (VGG16 veya ResNet) modeller kullanılarak Transfer Learning (Transfer Öğrenme) tekniği uygulandı. Son katmanlar probleme özgü olarak yeniden eğitildi.
+    Sonuç: Sınırlı sayıda veri ile yüksek hassasiyetli (high sensitivity) bir medikal teşhis modeli elde edildi.
 
 4. GAN ile Moda Ürün Tasarımı
 Ne: Var olmayan, tamamen yapay zeka tarafından üretilmiş yeni kıyafet ve moda ürünleri tasarımları oluşturma projesidir.
@@ -97,3 +92,4 @@ Ne: El röntgen görüntülerine bakarak bir bireyin kemik yaşını tahmin eden
 Nasıl: RSNA Kemik Yaşı veri seti kullanıldı. CNN tabanlı bir model (örn: Xception veya ResNet) sınıflandırma yerine regresyon (sayısal değer tahmini) yapacak şekilde uyarlandı. Dikkat mekanizmaları (Attention Maps) ile kemikleşme bölgelerine odaklanıldı.
 
 Sonuç: Radyologlara yardımcı olabilecek, ay/yıl bazında hassas yaş tahmini yapan bir sistem geliştirildi.
+
